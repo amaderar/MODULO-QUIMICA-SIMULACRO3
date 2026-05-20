@@ -1,0 +1,35 @@
+<svg width="340" height="175" viewBox="0 0 340 175" xmlns="http://www.w3.org/2000/svg" font-family="Arial" font-size="13">
+  
+  <text x="40"  y="100" text-anchor="middle" font-size="15" font-weight="bold">C</text>
+  <text x="120" y="100" text-anchor="middle" font-size="15" font-weight="bold">C</text>
+  <text x="210" y="100" text-anchor="middle" font-size="15" font-weight="bold">C</text>
+  <text x="295" y="100" text-anchor="middle" font-size="15" font-weight="bold">C</text>
+  <line x1="50"  y1="95" x2="110" y2="95" stroke="#333" stroke-width="2"/>
+  <line x1="130" y1="95" x2="200" y2="95" stroke="#333" stroke-width="2"/>
+  <line x1="220" y1="95" x2="285" y2="95" stroke="#333" stroke-width="2"/>
+  
+  <line x1="40" y1="88" x2="40" y2="62" stroke="#333" stroke-width="1.5"/><text x="40" y="55" text-anchor="middle">H</text>
+  <line x1="27" y1="96" x2="5"  y2="96" stroke="#333" stroke-width="1.5"/><text x="1" y="100" text-anchor="end">H</text>
+  <line x1="40" y1="108" x2="40" y2="132" stroke="#333" stroke-width="1.5"/><text x="40" y="144" text-anchor="middle">H</text>
+  
+  <line x1="120" y1="88" x2="120" y2="52" stroke="#333" stroke-width="2"/>
+  <text x="120" y="44" text-anchor="middle" font-size="15" font-weight="bold">C</text>
+  <line x1="108" y1="40" x2="90"  y2="25" stroke="#333" stroke-width="1.5"/><text x="86"  y="20" font-size="12" text-anchor="middle">H</text>
+  <line x1="132" y1="40" x2="150" y2="25" stroke="#333" stroke-width="1.5"/><text x="154" y="20" font-size="12" text-anchor="middle">H</text>
+  <line x1="120" y1="34" x2="120" y2="18" stroke="#333" stroke-width="1.5"/><text x="120" y="12" font-size="12" text-anchor="middle">H</text>
+  
+  <line x1="120" y1="108" x2="120" y2="132" stroke="#333" stroke-width="1.5"/><text x="120" y="144" text-anchor="middle">H</text>
+  
+  <line x1="210" y1="88" x2="210" y2="52" stroke="#333" stroke-width="2"/>
+  <text x="210" y="44" text-anchor="middle" font-size="15" font-weight="bold">C</text>
+  <line x1="198" y1="40" x2="180" y2="25" stroke="#333" stroke-width="1.5"/><text x="176" y="20" font-size="12" text-anchor="middle">H</text>
+  <line x1="222" y1="40" x2="240" y2="25" stroke="#333" stroke-width="1.5"/><text x="244" y="20" font-size="12" text-anchor="middle">H</text>
+  <line x1="210" y1="34" x2="210" y2="18" stroke="#333" stroke-width="1.5"/><text x="210" y="12" font-size="12" text-anchor="middle">H</text>
+  
+  <line x1="210" y1="108" x2="210" y2="132" stroke="#333" stroke-width="1.5"/><text x="210" y="144" text-anchor="middle">H</text>
+  
+  <line x1="295" y1="88" x2="295" y2="62" stroke="#333" stroke-width="1.5"/><text x="295" y="55" text-anchor="middle">H</text>
+  <line x1="308" y1="96" x2="330" y2="96" stroke="#333" stroke-width="1.5"/><text x="334" y="100" text-anchor="start">H</text>
+  <line x1="295" y1="108" x2="295" y2="132" stroke="#333" stroke-width="1.5"/><text x="295" y="144" text-anchor="middle">H</text>
+  
+</svg>
